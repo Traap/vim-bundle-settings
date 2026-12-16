@@ -73,7 +73,7 @@ set virtualedit+=block
 set nowrap
 syntax on
 
-"colorscheme abstract
+colorscheme abstract
 
 " -------------------------------------------------------------------------- }}}
 " {{{ Show trailing whitespaces
